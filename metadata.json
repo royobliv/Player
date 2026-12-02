@@ -1,0 +1,6 @@
+{
+  "name": "Pirates of the Study Player",
+  "description": "Pirates of the Study Player - Modern high-performance cinematic video player with pirate orange theme, gesture controls, and embed support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
